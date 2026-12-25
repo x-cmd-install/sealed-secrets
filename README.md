@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,393 · **Forks**: 791 · **Open issues**: 611 · **Contributors**: 184
+- **Stars**: 9,394 · **Forks**: 791 · **Open issues**: 611 · **Contributors**: 184
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 33 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 53 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 33 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-04 | 53 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for sealed-secrets lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:55:48Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:28:47Z._
